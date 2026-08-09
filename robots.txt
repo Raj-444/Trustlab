@@ -1,0 +1,23 @@
+# Robots.txt file for Trust LAB (https://trustlabbd.com/)
+
+User-agent: *
+Allow: /
+
+# Allow AI Search Engines for AEO & Generative Search
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Sitemap Location
+Sitemap: https://trustlabbd.com/sitemap.xml
